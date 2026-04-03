@@ -1,19 +1,19 @@
 # Finsight-DASHBOARD
 
 I'll build a complete, stunning Finance Dashboard as a React artifact. 
-
-Core Features
+**
+Core Features**
 
 Overview page — summary cards (balance, income, expenses, savings rate), a balance trend line chart, spending donut, monthly income vs expense bar chart, and recent transactions
 Transactions page — full searchable, filterable, sortable transaction list with type/category filters
 Insights page — top spending category, category breakdown bars, 3-month comparison chart, financial health meters, and smart observations
 
-Role-Based UI — use the role switcher in the bottom-left sidebar:
+**Role-Based UI** — use the role switcher in the bottom-left sidebar:
 
 Viewer — read-only, no add/delete controls
 Admin — "+ Add" button appears in the header, delete buttons on each transaction
 
-Other touches
+**Other touches**
 
 Responsive layout (collapses sidebar on mobile)
 Global search in the topbar auto-navigates to Transactions
